@@ -1,0 +1,9 @@
+module Verilog_switch_LED2
+input [0:0] sw_in
+input [0:0] sw_in_1
+output [0:0] ext_led
+output [0:0] ext_led_en
+output [0:0] ext_led_1
+output [0:0] ext_led_en_1
+output [0:0] ext_buzzer
+output [0:0] ext_buzzer_en
